@@ -1,0 +1,288 @@
+// 1. ПЕРЕМЕННЫЕ ИЗ ЛАБ №1 (задаются ДО импорта Bootstrap)
+// Один основной цвет для всего сайта
+$color-main:        #f9f;
+$color-on-main:     #F1FAEE;   // светлый текст на основном цвете
+
+$color-bg:          #f8f9fa;
+$color-header-bg:   $color-main;
+$color-header-text: $color-on-main;
+$color-accent:      $color-main;
+$color-btn:         darken($color-main, 8%);   // кнопки чуть темнее
+$color-btn-text:    #FFFFFF;
+$color-text:        #000000;
+$color-text-light:  #333333;
+$color-footer-bg:   $color-main;
+$color-footer-text: $color-on-main;
+$color-badge-bg:    $color-main;
+$color-badge-text:  #FFFFFF;
+$color-card:        $color-main;
+
+$gap:               24px;
+$radius:            10px;
+
+// 3. Подмена переменных Bootstrap
+$primary:                $color-main;
+$dark:                   $color-btn;
+$body-bg:                $color-bg;
+$body-color:             $color-text;
+$font-family-sans-serif: 'Segoe UI', Arial, sans-serif;
+$line-height-base:       1.6;
+$border-radius:          $radius;
+$grid-gutter-width:      $gap;
+
+// Служебные модули Bootstrap — только ПОСЛЕ переменных выше,
+// иначе $theme-colors уже построится из синего #0d6efd
+@import "~bootstrap/scss/functions";
+@import "~bootstrap/scss/variables";
+
+// 4. СОБСТВЕННЫЙ BREAKPOINT (1500px) — расширенный уровень
+$custom-breakpoints: (
+  "xxxl": 1500px
+);
+$grid-breakpoints: map-merge($grid-breakpoints, $custom-breakpoints);
+
+// Контейнер как в Лаб №1 (1000px); на xxxl — 1440px, при желании замените на 1000px
+$container-max-widths: (
+  sm:   540px,
+  md:   720px,
+  lg:   1000px,
+  xl:   1000px,
+  xxl:  1000px,
+  xxxl: 1440px
+);
+
+// 5. Bootstrap и FontAwesome
+@import "~bootstrap/scss/bootstrap";
+@import "~@fortawesome/fontawesome-free/css/all.min.css";
+
+// ШАПКА
+.navbar {
+  background-color: $color-header-bg;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
+  .navbar-brand,
+  .nav-link {
+    color: $color-header-text;
+  }
+
+  .navbar-toggler {
+    border-color: rgba($color-header-text, 0.5);
+  }
+}
+
+.btn-primary,
+.btn-dark {
+  --bs-btn-bg: #{$color-btn};
+  --bs-btn-border-color: #{$color-btn};
+  --bs-btn-color: #{$color-btn-text};
+  --bs-btn-hover-bg: #{darken($color-btn, 6%)};
+  --bs-btn-hover-border-color: #{darken($color-btn, 6%)};
+  --bs-btn-hover-color: #{$color-btn-text};
+  --bs-btn-active-bg: #{darken($color-btn, 10%)};
+  --bs-btn-active-border-color: #{darken($color-btn, 10%)};
+  --bs-btn-active-color: #{$color-btn-text};
+}
+
+// ЕДИНЫЙ СТИЛЬ ДЛЯ ВСЕХ КНОПОК В ШАПКЕ
+.header__btn,
+.navbar .btn {
+  background-color: $color-btn !important;
+  border: 1px solid $color-btn !important;
+  color: $color-btn-text !important;
+  border-radius: $radius;
+  padding: 8px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+
+  // Отступ справа между кнопками "Загрузить" и "Исследовать"
+  &:not(:last-child) {
+    margin-right: 12px;
+  }
+
+  // При наведении мыши (Hover)
+  &:hover {
+    background-color: lighten($color-main, 8%) !important; // Становится чуть светлее
+    border-color: lighten($color-main, 8%) !important;
+    color: #FFFFFF !important;
+  }
+
+  // ВАЖНО: При клике и ПОСЛЕ КЛИКА (:focus / :active)
+  // Этот блок убирает чёрный цвет и оставляет оливковую гамму!
+  &:focus,
+  &:active,
+  &:focus-visible {
+    background-color: $color-btn !important;
+    border-color: $color-btn !important;
+    color: #FFFFFF !important;
+    // Заменяем чёрную обводку на мягкое оливковое свечение:
+    box-shadow: 0 0 0 0.25rem rgba($color-main, 0.4) !important; 
+  }
+}
+
+// ОСНОВНОЙ КОНТЕНТ
+.main {
+  padding: 40px 0 60px;
+
+  &__heading {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: $color-text;
+    margin-bottom: 36px;
+
+    &::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background-color: $color-accent;
+      border-radius: 2px;
+      margin: 10px auto 0;
+    }
+  }
+}
+
+// КАРТОЧКИ
+// Разметка: <div class="row row-cols-1 row-cols-md-3 g-4"> <div class="col"> <div class="card h-100">
+.card {
+  background-color: #fff;
+  border: 2px solid darken($color-card, 10%);
+  border-radius: $radius;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &__img-wrap {
+    position: relative;
+    height: 200px;
+    flex-shrink: 0;
+    background-color: #dde;
+    overflow: hidden;
+
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+  }
+
+  &:hover &__img-wrap img {
+    transform: scale(1.07);
+  }
+
+  &__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    background-color: $color-badge-bg;
+    color: $color-badge-text;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px;
+    background-color: $color-card;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: $color-on-main;
+  }
+
+  .card-subtitle {
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: rgba($color-on-main, 0.85);
+  }
+
+  .card-text {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    margin-top: auto;
+    color: rgba($color-on-main, 0.8);
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(darken($color-card, 30%), 0.4);
+  }
+}
+
+// ПОДВАЛ (работает и для <footer>, и для <footer class="footer">)
+footer,
+.footer {
+  background-color: $color-footer-bg;
+  color: $color-footer-text;
+  padding: 20px 0;
+  border-top: 3px solid $color-accent;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__author {
+    flex: 1;
+    text-align: left;
+    font-size: 0.9rem;
+    opacity: 0.85;
+    color: $color-footer-text;
+    align-items: center;
+  }
+
+  &__socials {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  &__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 2px solid $color-footer-text;
+    color: $color-footer-text;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+
+    &:hover {
+      background-color: $color-footer-text;
+      color: $color-footer-bg;
+    }
+  }
+}
+
+// БЕСКОНЕЧНАЯ АНИМАЦИЯ FONTAWESOME В TOASTS — расширенный уровень
+@keyframes spin-clockwise {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.fa-spinner-animated {
+  display: inline-block;
+  animation: spin-clockwise 1.2s linear infinite;
+  color: $color-accent;
+}
