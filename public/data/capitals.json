@@ -1,0 +1,1717 @@
+[
+  {
+    "name": "Abuja",
+    "name_ru": "Абуджа",
+    "country": "Nigeria",
+    "country_ru": "Нигерия",
+    "country_code": "NG"
+  },
+  {
+    "name": "Addis Ababa",
+    "name_ru": "Аддис-Абеба",
+    "country": "Ethiopia",
+    "country_ru": "Эфиопия",
+    "country_code": "ET"
+  },
+  {
+    "name": "Accra",
+    "name_ru": "Аккра",
+    "country": "Ghana",
+    "country_ru": "Гана",
+    "country_code": "GH"
+  },
+  {
+    "name": "Algiers",
+    "name_ru": "Алжир",
+    "country": "Algeria",
+    "country_ru": "Алжир",
+    "country_code": "DZ"
+  },
+  {
+    "name": "Amman",
+    "name_ru": "Амман",
+    "country": "Jordan",
+    "country_ru": "Джордан",
+    "country_code": "JO"
+  },
+  {
+    "name": "Amsterdam",
+    "name_ru": "Амстердам",
+    "country": "Netherlands",
+    "country_ru": "Нидерланды",
+    "country_code": "NL"
+  },
+  {
+    "name": "Andorra la Vella",
+    "name_ru": "Андорра-ла-Велья",
+    "country": "Andorra",
+    "country_ru": "Андорра",
+    "country_code": "AD"
+  },
+  {
+    "name": "Ankara",
+    "name_ru": "Анкара",
+    "country": "Turkey",
+    "country_ru": "Турция",
+    "country_code": "TR"
+  },
+  {
+    "name": "Apia",
+    "name_ru": "Апиа",
+    "country": "Samoa",
+    "country_ru": "Самоа",
+    "country_code": "WS"
+  },
+  {
+    "name": "Asmara",
+    "name_ru": "Асмэра",
+    "country": "Eritrea",
+    "country_ru": "Эритрея",
+    "country_code": "ER"
+  },
+  {
+    "name": "Athens",
+    "name_ru": "Афины",
+    "country": "Greece",
+    "country_ru": "Греция",
+    "country_code": "GR"
+  },
+  {
+    "name": "Ashgabat",
+    "name_ru": "Ашхабад",
+    "country": "Turkmenistan",
+    "country_ru": "Туркменистан",
+    "country_code": "TM"
+  },
+  {
+    "name": "Baghdad",
+    "name_ru": "Багдад",
+    "country": "Iraq",
+    "country_ru": "Ирак",
+    "country_code": "IQ"
+  },
+  {
+    "name": "Baku",
+    "name_ru": "Баку",
+    "country": "Azerbaijan",
+    "country_ru": "Азербайджан",
+    "country_code": "AZ"
+  },
+  {
+    "name": "Bamako",
+    "name_ru": "Бамако",
+    "country": "Mali",
+    "country_ru": "Мали",
+    "country_code": "ML"
+  },
+  {
+    "name": "Bangui",
+    "name_ru": "Банги",
+    "country": "Central African Republic",
+    "country_ru": "Центральноафриканская Республика",
+    "country_code": "CF"
+  },
+  {
+    "name": "Bangkok",
+    "name_ru": "Бангкок",
+    "country": "Thailand",
+    "country_ru": "Таиланд",
+    "country_code": "TH"
+  },
+  {
+    "name": "Bandar Seri Begawan",
+    "name_ru": "Бандар-Сери-Бегаван",
+    "country": "Brunei",
+    "country_ru": "Бруней",
+    "country_code": "BN"
+  },
+  {
+    "name": "Banjul",
+    "name_ru": "Банжул",
+    "country": "Gambia",
+    "country_ru": "Гамбия",
+    "country_code": "GM"
+  },
+  {
+    "name": "Beirut",
+    "name_ru": "Бейрут",
+    "country": "Lebanon",
+    "country_ru": "Ливан",
+    "country_code": "LB"
+  },
+  {
+    "name": "Belgrade",
+    "name_ru": "Белград",
+    "country": "Serbia",
+    "country_ru": "Сербия",
+    "country_code": "RS"
+  },
+  {
+    "name": "Belmopan",
+    "name_ru": "Бельмопан",
+    "country": "Belize",
+    "country_ru": "Белиз",
+    "country_code": "BZ"
+  },
+  {
+    "name": "Berlin",
+    "name_ru": "Берлин",
+    "country": "Germany",
+    "country_ru": "Германия",
+    "country_code": "DE"
+  },
+  {
+    "name": "Bern",
+    "name_ru": "Берн",
+    "country": "Switzerland",
+    "country_ru": "Швейцария",
+    "country_code": "CH"
+  },
+  {
+    "name": "Bishkek",
+    "name_ru": "Бишкек",
+    "country": "Kyrgyzstan",
+    "country_ru": "Кыргызстан",
+    "country_code": "KG"
+  },
+  {
+    "name": "Brazzaville",
+    "name_ru": "Браззавиль",
+    "country": "Republic of the Congo",
+    "country_ru": "Конго",
+    "country_code": "CG"
+  },
+  {
+    "name": "Brasília",
+    "name_ru": "Бразилиа",
+    "country": "Brazil",
+    "country_ru": "Бразилия",
+    "country_code": "BR"
+  },
+  {
+    "name": "Bratislava",
+    "name_ru": "Братислава",
+    "country": "Slovakia",
+    "country_ru": "Словакия",
+    "country_code": "SK"
+  },
+  {
+    "name": "Bridgetown",
+    "name_ru": "Бриджтаун",
+    "country": "Barbados",
+    "country_ru": "Барбадос",
+    "country_code": "BB"
+  },
+  {
+    "name": "Brussels",
+    "name_ru": "Брюссель",
+    "country": "Belgium",
+    "country_ru": "Бельгия",
+    "country_code": "BE"
+  },
+  {
+    "name": "Budapest",
+    "name_ru": "Будапешт",
+    "country": "Hungary",
+    "country_ru": "Венгрия",
+    "country_code": "HU"
+  },
+  {
+    "name": "Bujumbura",
+    "name_ru": "Бужумбура",
+    "country": "Burundi",
+    "country_ru": "Бурунди",
+    "country_code": "BI"
+  },
+  {
+    "name": "Bucharest",
+    "name_ru": "Бухарест",
+    "country": "Romania",
+    "country_ru": "Румыния",
+    "country_code": "RO"
+  },
+  {
+    "name": "Buenos Aires",
+    "name_ru": "Буэнос-Айрес",
+    "country": "Argentina",
+    "country_ru": "Аргентина",
+    "country_code": "AR"
+  },
+  {
+    "name": "Vaduz",
+    "name_ru": "Вадуц",
+    "country": "Liechtenstein",
+    "country_ru": "Лихтенштейн",
+    "country_code": "LI"
+  },
+  {
+    "name": "Valletta",
+    "name_ru": "Валлетта",
+    "country": "Malta",
+    "country_ru": "Мальта",
+    "country_code": "MT"
+  },
+  {
+    "name": "Warsaw",
+    "name_ru": "Варшава",
+    "country": "Poland",
+    "country_ru": "Польша",
+    "country_code": "PL"
+  },
+  {
+    "name": "Wellington",
+    "name_ru": "Веллингтон",
+    "country": "New Zealand",
+    "country_ru": "Новая Зеландия",
+    "country_code": "NZ"
+  },
+  {
+    "name": "Vienna",
+    "name_ru": "Вена",
+    "country": "Austria",
+    "country_ru": "Австрия",
+    "country_code": "AT"
+  },
+  {
+    "name": "Victoria",
+    "name_ru": "Виктория",
+    "country": "Seychelles",
+    "country_ru": "Сейшельские острова",
+    "country_code": "SC"
+  },
+  {
+    "name": "Vilnius",
+    "name_ru": "Вильнюс",
+    "country": "Lithuania",
+    "country_ru": "Литва",
+    "country_code": "LT"
+  },
+  {
+    "name": "Windhoek",
+    "name_ru": "Виндхук",
+    "country": "Namibia",
+    "country_ru": "Намибия",
+    "country_code": "NA"
+  },
+  {
+    "name": "Vientiane",
+    "name_ru": "Вьентьян",
+    "country": "Laos",
+    "country_ru": "Лаос",
+    "country_code": "LA"
+  },
+  {
+    "name": "Gaborone",
+    "name_ru": "Габороне",
+    "country": "Botswana",
+    "country_ru": "Ботсвана",
+    "country_code": "BW"
+  },
+  {
+    "name": "Havana",
+    "name_ru": "Гавана",
+    "country": "Cuba",
+    "country_ru": "Куба",
+    "country_code": "CU"
+  },
+  {
+    "name": "Guatemala City",
+    "name_ru": "Гватемала-Сити",
+    "country": "Guatemala",
+    "country_ru": "Гватемала",
+    "country_code": "GT"
+  },
+  {
+    "name": "Dakar",
+    "name_ru": "Дакар",
+    "country": "Senegal",
+    "country_ru": "Сенегал",
+    "country_code": "SN"
+  },
+  {
+    "name": "Dhaka",
+    "name_ru": "Дакка",
+    "country": "Bangladesh",
+    "country_ru": "Бангладеш",
+    "country_code": "BD"
+  },
+  {
+    "name": "Damascus",
+    "name_ru": "Дамаск",
+    "country": "Syria",
+    "country_ru": "Сирия",
+    "country_code": "SY"
+  },
+  {
+    "name": "Jakarta",
+    "name_ru": "Джакарта",
+    "country": "Indonesia",
+    "country_ru": "Индонезия",
+    "country_code": "ID"
+  },
+  {
+    "name": "Djibouti",
+    "name_ru": "Джибути",
+    "country": "Djibouti",
+    "country_ru": "Джибути",
+    "country_code": "DJ"
+  },
+  {
+    "name": "Georgetown",
+    "name_ru": "Джорджтаун",
+    "country": "Guyana",
+    "country_ru": "Гайана",
+    "country_code": "GY"
+  },
+  {
+    "name": "Dili",
+    "name_ru": "Дили",
+    "country": "East Timor",
+    "country_ru": "Тимор-Лешти",
+    "country_code": "TL"
+  },
+  {
+    "name": "Dodoma",
+    "name_ru": "Додома",
+    "country": "Tanzania",
+    "country_ru": "Танзания",
+    "country_code": "TZ"
+  },
+  {
+    "name": "Doha",
+    "name_ru": "Доха",
+    "country": "Qatar",
+    "country_ru": "Катар",
+    "country_code": "QA"
+  },
+  {
+    "name": "Dublin",
+    "name_ru": "Дублин",
+    "country": "Ireland",
+    "country_ru": "Ирландия",
+    "country_code": "IE"
+  },
+  {
+    "name": "Yerevan",
+    "name_ru": "Ереван",
+    "country": "Armenia",
+    "country_ru": "Армения",
+    "country_code": "AM"
+  },
+  {
+    "name": "Zagreb",
+    "name_ru": "Загреб",
+    "country": "Croatia",
+    "country_ru": "Хорватия",
+    "country_code": "HR"
+  },
+  {
+    "name": "Jerusalem",
+    "name_ru": "Иерусалим",
+    "country": "Israel",
+    "country_ru": "Израиль",
+    "country_code": "IL"
+  },
+  {
+    "name": "Islamabad",
+    "name_ru": "Исламабад",
+    "country": "Pakistan",
+    "country_ru": "Пакистан",
+    "country_code": "PK"
+  },
+  {
+    "name": "Kabul",
+    "name_ru": "Кабул",
+    "country": "Afghanistan",
+    "country_ru": "Афганистан",
+    "country_code": "AF"
+  },
+  {
+    "name": "Cairo",
+    "name_ru": "Каир",
+    "country": "Egypt",
+    "country_ru": "Египет",
+    "country_code": "EG"
+  },
+  {
+    "name": "Kampala",
+    "name_ru": "Кампала",
+    "country": "Uganda",
+    "country_ru": "Уганда",
+    "country_code": "UG"
+  },
+  {
+    "name": "Canberra",
+    "name_ru": "Канберра",
+    "country": "Australia",
+    "country_ru": "Австралия",
+    "country_code": "AU"
+  },
+  {
+    "name": "Castries",
+    "name_ru": "Кастри",
+    "country": "Saint Lucia",
+    "country_ru": "Сент-Люсия",
+    "country_code": "LC"
+  },
+  {
+    "name": "Kathmandu",
+    "name_ru": "Катманду",
+    "country": "Nepal",
+    "country_ru": "Непал",
+    "country_code": "NP"
+  },
+  {
+    "name": "Kigali",
+    "name_ru": "Кигали",
+    "country": "Rwanda",
+    "country_ru": "Руанда",
+    "country_code": "RW"
+  },
+  {
+    "name": "Kyiv",
+    "name_ru": "Киев",
+    "country": "Ukraine",
+    "country_ru": "Украина",
+    "country_code": "UA"
+  },
+  {
+    "name": "Kingstown",
+    "name_ru": "Кингстаун",
+    "country": "Saint Vincent and the Grenadines",
+    "country_ru": "Сент-Винсент и Гренадины",
+    "country_code": "VC"
+  },
+  {
+    "name": "Kingston",
+    "name_ru": "Кингстон",
+    "country": "Jamaica",
+    "country_ru": "Ямайка",
+    "country_code": "JM"
+  },
+  {
+    "name": "Kinshasa",
+    "name_ru": "Киншаса",
+    "country": "Democratic Republic of the Congo",
+    "country_ru": "Демократическая Республика Конго",
+    "country_code": "CD"
+  },
+  {
+    "name": "Quito",
+    "name_ru": "Кито",
+    "country": "Ecuador",
+    "country_ru": "Эквадор",
+    "country_code": "EC"
+  },
+  {
+    "name": "Colombo",
+    "name_ru": "Коломбо",
+    "country": "Sri Lanka",
+    "country_ru": "Шри-Ланка",
+    "country_code": "LK"
+  },
+  {
+    "name": "Conakry",
+    "name_ru": "Конакри",
+    "country": "Guinea",
+    "country_ru": "Гвинея",
+    "country_code": "GN"
+  },
+  {
+    "name": "Copenhagen",
+    "name_ru": "Копенгаген",
+    "country": "Denmark",
+    "country_ru": "Дания",
+    "country_code": "DK"
+  },
+  {
+    "name": "Kuala Lumpur",
+    "name_ru": "Куала-Лумпур",
+    "country": "Malaysia",
+    "country_ru": "Малайзия",
+    "country_code": "MY"
+  },
+  {
+    "name": "Kuwait City",
+    "name_ru": "Кувейт-Сити",
+    "country": "Kuwait",
+    "country_ru": "Кувейт",
+    "country_code": "KW"
+  },
+  {
+    "name": "Libreville",
+    "name_ru": "Либревиль",
+    "country": "Gabon",
+    "country_ru": "Габон",
+    "country_code": "GA"
+  },
+  {
+    "name": "Lilongwe",
+    "name_ru": "Лилонгве",
+    "country": "Malawi",
+    "country_ru": "Малави",
+    "country_code": "MW"
+  },
+  {
+    "name": "Lima",
+    "name_ru": "Лима",
+    "country": "Peru",
+    "country_ru": "Перу",
+    "country_code": "PE"
+  },
+  {
+    "name": "Lisbon",
+    "name_ru": "Лиссабон",
+    "country": "Portugal",
+    "country_ru": "Португалия",
+    "country_code": "PT"
+  },
+  {
+    "name": "Lobamba",
+    "name_ru": "Лобамба",
+    "country": "Swaziland",
+    "country_ru": "Эсватини",
+    "country_code": "SZ"
+  },
+  {
+    "name": "Lomé",
+    "name_ru": "Ломе",
+    "country": "Togo",
+    "country_ru": "Того",
+    "country_code": "TG"
+  },
+  {
+    "name": "London",
+    "name_ru": "Лондон",
+    "country": "United Kingdom",
+    "country_ru": "Великобритания",
+    "country_code": "GB"
+  },
+  {
+    "name": "Luanda",
+    "name_ru": "Луанда",
+    "country": "Angola",
+    "country_ru": "Ангола",
+    "country_code": "AO"
+  },
+  {
+    "name": "Lusaka",
+    "name_ru": "Лусака",
+    "country": "Zambia",
+    "country_ru": "Замбия",
+    "country_code": "ZM"
+  },
+  {
+    "name": "Ljubljana",
+    "name_ru": "Любляна",
+    "country": "Slovenia",
+    "country_ru": "Словения",
+    "country_code": "SI"
+  },
+  {
+    "name": "Luxembourg",
+    "name_ru": "Люксембург",
+    "country": "Luxembourg",
+    "country_ru": "Люксембург",
+    "country_code": "LU"
+  },
+  {
+    "name": "Madrid",
+    "name_ru": "Мадрид",
+    "country": "Spain",
+    "country_ru": "Испания",
+    "country_code": "ES"
+  },
+  {
+    "name": "Malabo",
+    "name_ru": "Малабо",
+    "country": "Equatorial Guinea",
+    "country_ru": "Экваториальная Гвинея",
+    "country_code": "GQ"
+  },
+  {
+    "name": "Managua",
+    "name_ru": "Манагуа",
+    "country": "Nicaragua",
+    "country_ru": "Никарагуа",
+    "country_code": "NI"
+  },
+  {
+    "name": "Manama",
+    "name_ru": "Манама",
+    "country": "Bahrain",
+    "country_ru": "Бахрейн",
+    "country_code": "BH"
+  },
+  {
+    "name": "Manila",
+    "name_ru": "Манила",
+    "country": "Philippines",
+    "country_ru": "Филиппины",
+    "country_code": "PH"
+  },
+  {
+    "name": "Maputo",
+    "name_ru": "Мапуту",
+    "country": "Mozambique",
+    "country_ru": "Мозамбик",
+    "country_code": "MZ"
+  },
+  {
+    "name": "Maseru",
+    "name_ru": "Масеру",
+    "country": "Lesotho",
+    "country_ru": "Лесото",
+    "country_code": "LS"
+  },
+  {
+    "name": "Muscat",
+    "name_ru": "Маскат",
+    "country": "Oman",
+    "country_ru": "Оман",
+    "country_code": "OM"
+  },
+  {
+    "name": "Minsk",
+    "name_ru": "Минск",
+    "country": "Belarus",
+    "country_ru": "Беларусь",
+    "country_code": "BY"
+  },
+  {
+    "name": "Mogadishu",
+    "name_ru": "Могадишо",
+    "country": "Somalia",
+    "country_ru": "Сомали",
+    "country_code": "SO"
+  },
+  {
+    "name": "Monrovia",
+    "name_ru": "Монровия",
+    "country": "Liberia",
+    "country_ru": "Либерия",
+    "country_code": "LR"
+  },
+  {
+    "name": "Montevideo",
+    "name_ru": "Монтевидео",
+    "country": "Uruguay",
+    "country_ru": "Уругвай",
+    "country_code": "UY"
+  },
+  {
+    "name": "Moroni",
+    "name_ru": "Мороний",
+    "country": "Comoros",
+    "country_ru": "Коморские острова",
+    "country_code": "KM"
+  },
+  {
+    "name": "Moscow",
+    "name_ru": "Москва",
+    "country": "Russia",
+    "country_ru": "Россия",
+    "country_code": "RU"
+  },
+  {
+    "name": "Nairobi",
+    "name_ru": "Найроби",
+    "country": "Kenya",
+    "country_ru": "Кения",
+    "country_code": "KE"
+  },
+  {
+    "name": "Nassau",
+    "name_ru": "Нассау",
+    "country": "Bahamas",
+    "country_ru": "Багамы",
+    "country_code": "BS"
+  },
+  {
+    "name": "Nicosia",
+    "name_ru": "Никосия",
+    "country": "Cyprus",
+    "country_ru": "Кипр",
+    "country_code": "CY"
+  },
+  {
+    "name": "New Delhi",
+    "name_ru": "Нью-Дели",
+    "country": "India",
+    "country_ru": "Индия",
+    "country_code": "IN"
+  },
+  {
+    "name": "Oslo",
+    "name_ru": "Осло",
+    "country": "Norway",
+    "country_ru": "Норвегия",
+    "country_code": "NO"
+  },
+  {
+    "name": "Ottawa",
+    "name_ru": "Оттава",
+    "country": "Canada",
+    "country_ru": "Канада",
+    "country_code": "CA"
+  },
+  {
+    "name": "Paramaribo",
+    "name_ru": "Парамарибо",
+    "country": "Suriname",
+    "country_ru": "Суринам",
+    "country_code": "SR"
+  },
+  {
+    "name": "Paris",
+    "name_ru": "Париж",
+    "country": "France",
+    "country_ru": "Франция",
+    "country_code": "FR"
+  },
+  {
+    "name": "Beijing",
+    "name_ru": "Пекин",
+    "country": "China",
+    "country_ru": "Китай",
+    "country_code": "CN"
+  },
+  {
+    "name": "Phnom Penh",
+    "name_ru": "Пномпень",
+    "country": "Cambodia",
+    "country_ru": "Камбоджа",
+    "country_code": "KH"
+  },
+  {
+    "name": "Podgorica",
+    "name_ru": "Подгорица",
+    "country": "Montenegro",
+    "country_ru": "Черногория",
+    "country_code": "ME"
+  },
+  {
+    "name": "Port Louis",
+    "name_ru": "Порт-Луи",
+    "country": "Mauritius",
+    "country_ru": "Маврикий",
+    "country_code": "MU"
+  },
+  {
+    "name": "Port Moresby",
+    "name_ru": "Порт-Морсби",
+    "country": "Papua New Guinea",
+    "country_ru": "Папуа - Новая Гвинея",
+    "country_code": "PG"
+  },
+  {
+    "name": "Port-au-Prince",
+    "name_ru": "Порт-о-Пренс",
+    "country": "Haiti",
+    "country_ru": "Гаити",
+    "country_code": "HT"
+  },
+  {
+    "name": "Port of Spain",
+    "name_ru": "Порт-оф-Спейн",
+    "country": "Trinidad and Tobago",
+    "country_ru": "Тринидад и Тобаго",
+    "country_code": "TT"
+  },
+  {
+    "name": "Porto-Novo",
+    "name_ru": "Порто-Ново",
+    "country": "Benin",
+    "country_ru": "Бенин",
+    "country_code": "BJ"
+  },
+  {
+    "name": "Prague",
+    "name_ru": "Прага",
+    "country": "Czech Republic",
+    "country_ru": "Чешская Республика",
+    "country_code": "CZ"
+  },
+  {
+    "name": "Praia",
+    "name_ru": "Прая",
+    "country": "Cape Verde",
+    "country_ru": "Кабо-Верде",
+    "country_code": "CV"
+  },
+  {
+    "name": "Pretoria",
+    "name_ru": "Претория",
+    "country": "South Africa",
+    "country_ru": "Южная Африка",
+    "country_code": "ZA"
+  },
+  {
+    "name": "Pyongyang",
+    "name_ru": "Пхеньян",
+    "country": "North Korea",
+    "country_ru": "Северная Корея",
+    "country_code": "KP"
+  },
+  {
+    "name": "Rabat",
+    "name_ru": "Рабат",
+    "country": "Morocco",
+    "country_ru": "Марокко",
+    "country_code": "MA"
+  },
+  {
+    "name": "Riga",
+    "name_ru": "Рига",
+    "country": "Latvia",
+    "country_ru": "Латвия",
+    "country_code": "LV"
+  },
+  {
+    "name": "Rome",
+    "name_ru": "Рим",
+    "country": "Italy",
+    "country_ru": "Италия",
+    "country_code": "IT"
+  },
+  {
+    "name": "Roseau",
+    "name_ru": "Розо",
+    "country": "Dominica",
+    "country_ru": "Доминика",
+    "country_code": "DM"
+  },
+  {
+    "name": "San Salvador",
+    "name_ru": "Сан-Сальвадор",
+    "country": "El Salvador",
+    "country_ru": "Сальвадор",
+    "country_code": "SV"
+  },
+  {
+    "name": "São Tomé",
+    "name_ru": "Сан-Томе (город)",
+    "country": "Sao Tome and Principe",
+    "country_ru": "Сан-Томе и Принсипи",
+    "country_code": "ST"
+  },
+  {
+    "name": "San José",
+    "name_ru": "Сан-Хосе",
+    "country": "Costa Rica",
+    "country_ru": "Коста-Рика",
+    "country_code": "CR"
+  },
+  {
+    "name": "Santo Domingo",
+    "name_ru": "Санто-Доминго",
+    "country": "Dominican Republic",
+    "country_ru": "Доминиканская Республика",
+    "country_code": "DO"
+  },
+  {
+    "name": "Santiago",
+    "name_ru": "Сантьяго",
+    "country": "Chile",
+    "country_ru": "Чили",
+    "country_code": "CL"
+  },
+  {
+    "name": "Sarajevo",
+    "name_ru": "Сараево",
+    "country": "Bosnia and Herzegovina",
+    "country_ru": "Босния и Герцеговина",
+    "country_code": "BA"
+  },
+  {
+    "name": "Seoul",
+    "name_ru": "Сеул",
+    "country": "South Korea",
+    "country_ru": "Южная Корея",
+    "country_code": "KR"
+  },
+  {
+    "name": "Singapore",
+    "name_ru": "Сингапур",
+    "country": "Singapore",
+    "country_ru": "Сингапур",
+    "country_code": "SG"
+  },
+  {
+    "name": "Skopje",
+    "name_ru": "Скопье",
+    "country": "North Macedonia",
+    "country_ru": "Северная Македония",
+    "country_code": "MK"
+  },
+  {
+    "name": "Sofia",
+    "name_ru": "София",
+    "country": "Bulgaria",
+    "country_ru": "Болгария",
+    "country_code": "BG"
+  },
+  {
+    "name": "Stockholm",
+    "name_ru": "Стокгольм",
+    "country": "Sweden",
+    "country_ru": "Швеция",
+    "country_code": "SE"
+  },
+  {
+    "name": "Suva",
+    "name_ru": "Сува",
+    "country": "Fiji",
+    "country_ru": "Острова Фиджи",
+    "country_code": "FJ"
+  },
+  {
+    "name": "Sucre",
+    "name_ru": "Сукре",
+    "country": "Bolivia",
+    "country_ru": "Боливия",
+    "country_code": "BO"
+  },
+  {
+    "name": "Mexico City",
+    "name_ru": "Сьюдад-де-Мехико",
+    "country": "Mexico",
+    "country_ru": "Мексика",
+    "country_code": "MX"
+  },
+  {
+    "name": "Taipei",
+    "name_ru": "Тайбэй",
+    "country": "Taiwan",
+    "country_ru": "Тайвань",
+    "country_code": "TW"
+  },
+  {
+    "name": "Tallinn",
+    "name_ru": "Таллинн",
+    "country": "Estonia",
+    "country_ru": "Эстония",
+    "country_code": "EE"
+  },
+  {
+    "name": "Tashkent",
+    "name_ru": "Ташкент",
+    "country": "Uzbekistan",
+    "country_ru": "Узбекистан",
+    "country_code": "UZ"
+  },
+  {
+    "name": "Tbilisi",
+    "name_ru": "Тбилиси",
+    "country": "Georgia",
+    "country_ru": "Джорджия",
+    "country_code": "GE"
+  },
+  {
+    "name": "Tehran",
+    "name_ru": "Тегеран",
+    "country": "Iran",
+    "country_ru": "Иран",
+    "country_code": "IR"
+  },
+  {
+    "name": "Tegucigalpa",
+    "name_ru": "Тегусигальпа",
+    "country": "Honduras",
+    "country_ru": "Гондурас",
+    "country_code": "HN"
+  },
+  {
+    "name": "Tirana",
+    "name_ru": "Тирана",
+    "country": "Albania",
+    "country_ru": "Албания",
+    "country_code": "AL"
+  },
+  {
+    "name": "Tokyo",
+    "name_ru": "Токио",
+    "country": "Japan",
+    "country_ru": "Япония",
+    "country_code": "JP"
+  },
+  {
+    "name": "Tripoli",
+    "name_ru": "Триполи",
+    "country": "Libya",
+    "country_ru": "Ливия",
+    "country_code": "LY"
+  },
+  {
+    "name": "Tunis",
+    "name_ru": "Тунис",
+    "country": "Tunisia",
+    "country_ru": "Тунис",
+    "country_code": "TN"
+  },
+  {
+    "name": "Thimphu",
+    "name_ru": "Тхимпху",
+    "country": "Bhutan",
+    "country_ru": "Бутан",
+    "country_code": "BT"
+  },
+  {
+    "name": "Ouagadougou",
+    "name_ru": "Уагадугу",
+    "country": "Burkina Faso",
+    "country_ru": "Буркина-Фасо",
+    "country_code": "BF"
+  },
+  {
+    "name": "Freetown",
+    "name_ru": "Фритаун",
+    "country": "Sierra Leone",
+    "country_ru": "Сьерра-Леоне",
+    "country_code": "SL"
+  },
+  {
+    "name": "Funafuti",
+    "name_ru": "Фунафути",
+    "country": "Tuvalu",
+    "country_ru": "Тувалу",
+    "country_code": "TV"
+  },
+  {
+    "name": "Hanoi",
+    "name_ru": "Ханой",
+    "country": "Vietnam",
+    "country_ru": "Вьетнам",
+    "country_code": "VN"
+  },
+  {
+    "name": "Harare",
+    "name_ru": "Хараре",
+    "country": "Zimbabwe",
+    "country_ru": "Зимбабве",
+    "country_code": "ZW"
+  },
+  {
+    "name": "Khartoum",
+    "name_ru": "Хартум",
+    "country": "Sudan",
+    "country_ru": "Судан",
+    "country_code": "SD"
+  },
+  {
+    "name": "Helsinki",
+    "name_ru": "Хельсинки",
+    "country": "Finland",
+    "country_ru": "Финляндия",
+    "country_code": "FI"
+  },
+  {
+    "name": "Honiara",
+    "name_ru": "Хониара",
+    "country": "Solomon Islands",
+    "country_ru": "Соломоновы острова",
+    "country_code": "SB"
+  },
+  {
+    "name": "Riyadh",
+    "name_ru": "Эр-Рияд",
+    "country": "Saudi Arabia",
+    "country_ru": "Саудовская Аравия",
+    "country_code": "SA"
+  },
+  {
+    "name": "Yamoussoukro",
+    "name_ru": "Ямусукро",
+    "country": "Ivory Coast",
+    "country_ru": "Кот-д'Ивуар (Берег Слоновой Кости)",
+    "country_code": "CI"
+  },
+  {
+    "name": "Yaren",
+    "name_ru": "Ярен",
+    "country": "Nauru",
+    "country_ru": "Науру",
+    "country_code": "NR"
+  },
+  {
+    "name": "Yaoundé",
+    "name_ru": "Яунде",
+    "country": "Cameroon",
+    "country_ru": "Камерун",
+    "country_code": "CM"
+  },
+  {
+    "name": "Abu Dhabi",
+    "name_ru": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "country_ru": "Объединенные Арабские Эмираты",
+    "country_code": "AE"
+  },
+  {
+    "name": "Adamstown",
+    "name_ru": "Adamstown",
+    "country": "Pitcairn Islands",
+    "country_ru": "Остров Питкэрн",
+    "country_code": "PN"
+  },
+  {
+    "name": "Alofi",
+    "name_ru": "Alofi",
+    "country": "Niue",
+    "country_ru": "Ниуэ",
+    "country_code": "NU"
+  },
+  {
+    "name": "Antananarivo",
+    "name_ru": "Antananarivo",
+    "country": "Madagascar",
+    "country_ru": "Мадагаскар",
+    "country_code": "MG"
+  },
+  {
+    "name": "Astana",
+    "name_ru": "Astana",
+    "country": "Kazakhstan",
+    "country_ru": "Казахстан",
+    "country_code": "KZ"
+  },
+  {
+    "name": "Asunción",
+    "name_ru": "Asunción",
+    "country": "Paraguay",
+    "country_ru": "Парагвай",
+    "country_code": "PY"
+  },
+  {
+    "name": "Avarua",
+    "name_ru": "Avarua",
+    "country": "Cook Islands",
+    "country_ru": "Острова Кука",
+    "country_code": "CK"
+  },
+  {
+    "name": "Basse-Terre",
+    "name_ru": "Basse-Terre",
+    "country": "Guadeloupe",
+    "country_ru": "Гваделупа",
+    "country_code": "GP"
+  },
+  {
+    "name": "Basseterre",
+    "name_ru": "Basseterre",
+    "country": "Saint Kitts and Nevis",
+    "country_ru": "Сент-Китс и Невис",
+    "country_code": "KN"
+  },
+  {
+    "name": "Bissau",
+    "name_ru": "Bissau",
+    "country": "Guinea-Bissau",
+    "country_ru": "Гвинея-Бисау",
+    "country_code": "GW"
+  },
+  {
+    "name": "Bogotá",
+    "name_ru": "Bogotá",
+    "country": "Colombia",
+    "country_ru": "Колумбия",
+    "country_code": "CO"
+  },
+  {
+    "name": "Caracas",
+    "name_ru": "Caracas",
+    "country": "Venezuela",
+    "country_ru": "Венесуэла",
+    "country_code": "VE"
+  },
+  {
+    "name": "Cayenne",
+    "name_ru": "Cayenne",
+    "country": "French Guiana",
+    "country_ru": "Французская Гвиана",
+    "country_code": "GF"
+  },
+  {
+    "name": "Charlotte Amalie",
+    "name_ru": "Charlotte Amalie",
+    "country": "U.S. Virgin Islands",
+    "country_ru": "Виргинские острова (США)",
+    "country_code": "VI"
+  },
+  {
+    "name": "Chișinău",
+    "name_ru": "Chișinău",
+    "country": "Moldova",
+    "country_ru": "Молдова",
+    "country_code": "MD"
+  },
+  {
+    "name": "City of San Marino",
+    "name_ru": "City of San Marino",
+    "country": "San Marino",
+    "country_ru": "Сан-Марино",
+    "country_code": "SM"
+  },
+  {
+    "name": "City of Victoria",
+    "name_ru": "City of Victoria",
+    "country": "Hong Kong",
+    "country_ru": "Гонконг С.А.Р.",
+    "country_code": "HK"
+  },
+  {
+    "name": "Cockburn Town",
+    "name_ru": "Cockburn Town",
+    "country": "Turks and Caicos Islands",
+    "country_ru": "Острова Теркс и Кайкос",
+    "country_code": "TC"
+  },
+  {
+    "name": "Diego Garcia",
+    "name_ru": "Diego Garcia",
+    "country": "British Indian Ocean Territory",
+    "country_ru": "Британская территория в Индийском океане",
+    "country_code": "IO"
+  },
+  {
+    "name": "Douglas",
+    "name_ru": "Douglas",
+    "country": "Isle of Man",
+    "country_ru": "Мэн (остров)",
+    "country_code": "IM"
+  },
+  {
+    "name": "Dushanbe",
+    "name_ru": "Dushanbe",
+    "country": "Tajikistan",
+    "country_ru": "Таджикистан",
+    "country_code": "TJ"
+  },
+  {
+    "name": "El Aaiún",
+    "name_ru": "El Aaiún",
+    "country": "Western Sahara",
+    "country_ru": "Западная Сахара",
+    "country_code": "EH"
+  },
+  {
+    "name": "Fakaofo",
+    "name_ru": "Fakaofo",
+    "country": "Tokelau",
+    "country_ru": "Токелау",
+    "country_code": "TK"
+  },
+  {
+    "name": "Flying Fish Cove",
+    "name_ru": "Flying Fish Cove",
+    "country": "Christmas Island",
+    "country_ru": "Остров Рождества",
+    "country_code": "CX"
+  },
+  {
+    "name": "Fort-de-France",
+    "name_ru": "Fort-de-France",
+    "country": "Martinique",
+    "country_ru": "Мартиника",
+    "country_code": "MQ"
+  },
+  {
+    "name": "George Town",
+    "name_ru": "George Town",
+    "country": "Cayman Islands",
+    "country_ru": "Каймановы острова",
+    "country_code": "KY"
+  },
+  {
+    "name": "Gibraltar",
+    "name_ru": "Gibraltar",
+    "country": "Gibraltar",
+    "country_ru": "Гибралтар",
+    "country_code": "GI"
+  },
+  {
+    "name": "Gustavia",
+    "name_ru": "Gustavia",
+    "country": "Saint Barthelemy",
+    "country_ru": "Сен-Бартелеми",
+    "country_code": "BL"
+  },
+  {
+    "name": "Hagåtña",
+    "name_ru": "Hagåtña",
+    "country": "Guam",
+    "country_ru": "Гуам",
+    "country_code": "GU"
+  },
+  {
+    "name": "Hamilton",
+    "name_ru": "Hamilton",
+    "country": "Bermuda",
+    "country_ru": "Бермуды",
+    "country_code": "BM"
+  },
+  {
+    "name": "Jamestown",
+    "name_ru": "Jamestown",
+    "country": "Saint Helena",
+    "country_ru": "Святая Елена",
+    "country_code": "SH"
+  },
+  {
+    "name": "Juba",
+    "name_ru": "Juba",
+    "country": "South Sudan",
+    "country_ru": "Южный Судан",
+    "country_code": "SS"
+  },
+  {
+    "name": "King Edward Point",
+    "name_ru": "King Edward Point",
+    "country": "South Georgia and the South Sandwich Islands",
+    "country_ru": "Южная Джорджия",
+    "country_code": "GS"
+  },
+  {
+    "name": "Kingston",
+    "name_ru": "Kingston",
+    "country": "Norfolk Island",
+    "country_ru": "Остров Норфолк",
+    "country_code": "NF"
+  },
+  {
+    "name": "Kralendijk",
+    "name_ru": "Kralendijk",
+    "country": "Bonaire",
+    "country_ru": "Бонайре, Синт-Эстатиус и Саба",
+    "country_code": "BQ"
+  },
+  {
+    "name": "Longyearbyen",
+    "name_ru": "Longyearbyen",
+    "country": "Svalbard and Jan Mayen",
+    "country_ru": "Шпицберген и острова Ян-Майен",
+    "country_code": "SJ"
+  },
+  {
+    "name": "Majuro",
+    "name_ru": "Majuro",
+    "country": "Marshall Islands",
+    "country_ru": "Маршалловы острова",
+    "country_code": "MH"
+  },
+  {
+    "name": "Malé",
+    "name_ru": "Malé",
+    "country": "Maldives",
+    "country_ru": "Мальдивы",
+    "country_code": "MV"
+  },
+  {
+    "name": "Mamoudzou",
+    "name_ru": "Mamoudzou",
+    "country": "Mayotte",
+    "country_ru": "Майотта",
+    "country_code": "YT"
+  },
+  {
+    "name": "Mariehamn",
+    "name_ru": "Mariehamn",
+    "country": "Aland",
+    "country_ru": "Аландские острова",
+    "country_code": "AX"
+  },
+  {
+    "name": "Marigot",
+    "name_ru": "Marigot",
+    "country": "Saint Martin (French part)",
+    "country_ru": "Сен-Мартен (французская часть)",
+    "country_code": "MF"
+  },
+  {
+    "name": "Mata-Utu",
+    "name_ru": "Mata-Utu",
+    "country": "Wallis and Futuna",
+    "country_ru": "Острова Уоллис и Футуна",
+    "country_code": "WF"
+  },
+  {
+    "name": "Monaco",
+    "name_ru": "Monaco",
+    "country": "Monaco",
+    "country_ru": "Монако",
+    "country_code": "MC"
+  },
+  {
+    "name": "N'Djamena",
+    "name_ru": "N'Djamena",
+    "country": "Chad",
+    "country_ru": "Чад",
+    "country_code": "TD"
+  },
+  {
+    "name": "Naypyidaw",
+    "name_ru": "Naypyidaw",
+    "country": "Myanmar (Burma)",
+    "country_ru": "Мьянма",
+    "country_code": "MM"
+  },
+  {
+    "name": "Ngerulmud",
+    "name_ru": "Ngerulmud",
+    "country": "Palau",
+    "country_ru": "Палау",
+    "country_code": "PW"
+  },
+  {
+    "name": "Niamey",
+    "name_ru": "Niamey",
+    "country": "Niger",
+    "country_ru": "Нигер",
+    "country_code": "NE"
+  },
+  {
+    "name": "Nouakchott",
+    "name_ru": "Nouakchott",
+    "country": "Mauritania",
+    "country_ru": "Мавритания",
+    "country_code": "MR"
+  },
+  {
+    "name": "Nouméa",
+    "name_ru": "Nouméa",
+    "country": "New Caledonia",
+    "country_ru": "Новая Каледония",
+    "country_code": "NC"
+  },
+  {
+    "name": "Nuku'alofa",
+    "name_ru": "Nuku'alofa",
+    "country": "Tonga",
+    "country_ru": "Тонга",
+    "country_code": "TO"
+  },
+  {
+    "name": "Nuuk",
+    "name_ru": "Nuuk",
+    "country": "Greenland",
+    "country_ru": "Гренландия",
+    "country_code": "GL"
+  },
+  {
+    "name": "Oranjestad",
+    "name_ru": "Oranjestad",
+    "country": "Aruba",
+    "country_ru": "Аруба",
+    "country_code": "AW"
+  },
+  {
+    "name": "Pago Pago",
+    "name_ru": "Pago Pago",
+    "country": "American Samoa",
+    "country_ru": "Американское Самоа",
+    "country_code": "AS"
+  },
+  {
+    "name": "Palikir",
+    "name_ru": "Palikir",
+    "country": "Micronesia",
+    "country_ru": "Микронезия",
+    "country_code": "FM"
+  },
+  {
+    "name": "Panama City",
+    "name_ru": "Panama City",
+    "country": "Panama",
+    "country_ru": "Панама",
+    "country_code": "PA"
+  },
+  {
+    "name": "Papeetē",
+    "name_ru": "Papeetē",
+    "country": "French Polynesia",
+    "country_ru": "Французская Полинезия",
+    "country_code": "PF"
+  },
+  {
+    "name": "Philipsburg",
+    "name_ru": "Philipsburg",
+    "country": "Sint Maarten (Dutch part)",
+    "country_ru": "Синт-Мартен (голландская часть)",
+    "country_code": "SX"
+  },
+  {
+    "name": "Plymouth",
+    "name_ru": "Plymouth",
+    "country": "Montserrat",
+    "country_ru": "Монтсеррат",
+    "country_code": "MS"
+  },
+  {
+    "name": "Port Vila",
+    "name_ru": "Port Vila",
+    "country": "Vanuatu",
+    "country_ru": "Вануату",
+    "country_code": "VU"
+  },
+  {
+    "name": "Port-aux-Français",
+    "name_ru": "Port-aux-Français",
+    "country": "French Southern Territories",
+    "country_ru": "Французские южные территории",
+    "country_code": "TF"
+  },
+  {
+    "name": "Pristina",
+    "name_ru": "Pristina",
+    "country": "Kosovo",
+    "country_ru": "Косово",
+    "country_code": "XK"
+  },
+  {
+    "name": "Ramallah",
+    "name_ru": "Ramallah",
+    "country": "Palestine",
+    "country_ru": "Оккупированная палестинская территория",
+    "country_code": "PS"
+  },
+  {
+    "name": "Reykjavik",
+    "name_ru": "Reykjavik",
+    "country": "Iceland",
+    "country_ru": "Исландия",
+    "country_code": "IS"
+  },
+  {
+    "name": "Road Town",
+    "name_ru": "Road Town",
+    "country": "British Virgin Islands",
+    "country_ru": "Виргинские острова (Британские)",
+    "country_code": "VG"
+  },
+  {
+    "name": "Saint Helier",
+    "name_ru": "Saint Helier",
+    "country": "Jersey",
+    "country_ru": "Джерси",
+    "country_code": "JE"
+  },
+  {
+    "name": "Saint John's",
+    "name_ru": "Saint John's",
+    "country": "Antigua and Barbuda",
+    "country_ru": "Антигуа и Барбуда",
+    "country_code": "AG"
+  },
+  {
+    "name": "Saint-Denis",
+    "name_ru": "Saint-Denis",
+    "country": "Reunion",
+    "country_ru": "Воссоединение",
+    "country_code": "RE"
+  },
+  {
+    "name": "Saint-Pierre",
+    "name_ru": "Saint-Pierre",
+    "country": "Saint Pierre and Miquelon",
+    "country_ru": "Сен-Пьер и Микелон",
+    "country_code": "PM"
+  },
+  {
+    "name": "Saipan",
+    "name_ru": "Saipan",
+    "country": "Northern Mariana Islands",
+    "country_ru": "Северные Марианские острова",
+    "country_code": "MP"
+  },
+  {
+    "name": "San Juan",
+    "name_ru": "San Juan",
+    "country": "Puerto Rico",
+    "country_ru": "Пуэрто-Рико",
+    "country_code": "PR"
+  },
+  {
+    "name": "Sana'a",
+    "name_ru": "Sana'a",
+    "country": "Yemen",
+    "country_ru": "Йемен",
+    "country_code": "YE"
+  },
+  {
+    "name": "South Tarawa",
+    "name_ru": "South Tarawa",
+    "country": "Kiribati",
+    "country_ru": "Кирибати",
+    "country_code": "KI"
+  },
+  {
+    "name": "St. George's",
+    "name_ru": "St. George's",
+    "country": "Grenada",
+    "country_ru": "Гренада",
+    "country_code": "GD"
+  },
+  {
+    "name": "St. Peter Port",
+    "name_ru": "St. Peter Port",
+    "country": "Guernsey",
+    "country_ru": "Гернси и Олдерни",
+    "country_code": "GG"
+  },
+  {
+    "name": "Stanley",
+    "name_ru": "Stanley",
+    "country": "Falkland Islands",
+    "country_ru": "Фолклендские острова",
+    "country_code": "FK"
+  },
+  {
+    "name": "The Valley",
+    "name_ru": "The Valley",
+    "country": "Anguilla",
+    "country_ru": "Ангилья",
+    "country_code": "AI"
+  },
+  {
+    "name": "Tórshavn",
+    "name_ru": "Tórshavn",
+    "country": "Faroe Islands",
+    "country_ru": "Фарерские острова",
+    "country_code": "FO"
+  },
+  {
+    "name": "Ulan Bator",
+    "name_ru": "Ulan Bator",
+    "country": "Mongolia",
+    "country_ru": "Монголия",
+    "country_code": "MN"
+  },
+  {
+    "name": "Vatican City",
+    "name_ru": "Vatican City",
+    "country": "Vatican City",
+    "country_ru": "Город-государство Ватикан (Святой Престол)",
+    "country_code": "VA"
+  },
+  {
+    "name": "Washington D.C.",
+    "name_ru": "Washington D.C.",
+    "country": "United States",
+    "country_ru": "Соединенные Штаты",
+    "country_code": "US"
+  },
+  {
+    "name": "West Island",
+    "name_ru": "West Island",
+    "country": "Cocos (Keeling) Islands",
+    "country_ru": "Кокосовые (Килинг) острова",
+    "country_code": "CC"
+  },
+  {
+    "name": "Willemstad",
+    "name_ru": "Willemstad",
+    "country": "Curacao",
+    "country_ru": "Кюрасао",
+    "country_code": "CW"
+  }
+]

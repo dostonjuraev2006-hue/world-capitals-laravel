@@ -1,6 +1,6 @@
 // 1. ПЕРЕМЕННЫЕ ИЗ ЛАБ №1 (задаются ДО импорта Bootstrap)
 // Один основной цвет для всего сайта
-$color-main:        #f9f;
+$color-main:        #414833;
 $color-on-main:     #F1FAEE;   // светлый текст на основном цвете
 
 $color-bg:          #f8f9fa;
@@ -285,4 +285,144 @@ footer,
   display: inline-block;
   animation: spin-clockwise 1.2s linear infinite;
   color: $color-accent;
+}
+
+.card-img-top {
+  width: 100%;
+  aspect-ratio: 16 / 15;
+  object-fit: cover;   // обрезает фото по центру, не искажая
+}
+
+.capital-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: $color-main;
+  color: $color-on-main;
+  border: 2px solid darken($color-main, 18%);
+  border-radius: 14px;
+  overflow: hidden;
+
+  &__media { position: relative; }
+
+  &__img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 15;   // почти квадрат, как в ЛР 2
+    object-fit: cover;       // любое фото обрезается по центру, без искажений
+  }
+
+  &__badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: .25rem .65rem;
+    border-radius: 999px;
+    background: darken($color-main, 8%);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 700;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.25rem;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  &__country {
+    margin-bottom: .75rem;
+    font-size: .85rem;
+    font-weight: 700;
+  }
+
+  &__text {
+    flex: 1;
+    font-size: .95rem;
+    line-height: 1.7;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: stretch;
+    gap: .5rem;
+    margin-top: 1rem;
+  }
+
+  &__form { display: contents; }
+
+  &__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: .75rem 1rem;
+    border: 0;
+    border-radius: 10px;
+    background: $color-btn;
+    color: $color-btn-text;
+    font-family: inherit;
+    font-size: 1.05rem;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover { background: darken($color-btn, 5%); color: #fff; }
+
+    &--main { flex: 1; }
+    &--icon { flex: 0 0 3rem; padding: .75rem 0; }
+  }
+}
+
+/* Выпадающий список столиц */
+.capital-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 4px;
+    max-height: 260px;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-item {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    background: #fff;
+    text-align: left;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.suggestion-item:hover {
+    background: #f0f2ed;
+}
+
+.suggestion-empty {
+    padding: 12px 15px;
+    color: #777;
+}
+
+.capital-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transform-origin: center;
+
+    &:hover {
+        transform: scale(1.03);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        z-index: 2;
+    }
 }
